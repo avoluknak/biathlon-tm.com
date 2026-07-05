@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BiathlonTM — Personal Season Goal Tracker</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #DCE2F6;
+    color: #16182F;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .icon-wrap {
+    width: 96px;
+    height: 96px;
+    background: #fff;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    box-shadow: 0 4px 20px rgba(22,24,47,0.18);
+  }
+  h1 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
+  p  { font-size: 1.05rem; color: #4a4f7a; max-width: 480px; margin-bottom: 32px; }
+  .badge {
+    display: inline-block;
+    background: #16182F;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 40px;
+  }
+  footer { font-size: 0.8rem; color: #7a80a8; }
+  footer a { color: #4a6fa5; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+  <div class="icon-wrap">
+    <svg width="72" height="72" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <!-- Outer red ring -->
+      <circle cx="50" cy="50" r="48" fill="#CC2020"/>
+      <!-- White ring -->
+      <circle cx="50" cy="50" r="37" fill="#FFFFFF"/>
+      <!-- Red ring -->
+      <circle cx="50" cy="50" r="27" fill="#CC2020"/>
+      <!-- White ring -->
+      <circle cx="50" cy="50" r="17" fill="#FFFFFF"/>
+      <!-- Red bullseye -->
+      <circle cx="50" cy="50" r="8" fill="#CC2020"/>
+      <!-- Centre white dot -->
+      <circle cx="50" cy="50" r="3" fill="#FFFFFF"/>
+    </svg>
+  </div>
+
+  <h1>BiathlonTM</h1>
+  <p>Personal seasonal goal tracker. Hit your targets, build habits, track progress — season by season.</p>
+  <a class="badge" href="#">Coming soon on Google Play</a>
+
+  <footer>
+    &copy; 2026 BiathlonTM &nbsp;·&nbsp; <a href="/privacy-policy">Privacy Policy</a>
+  </footer>
+
+</body>
+</html>
